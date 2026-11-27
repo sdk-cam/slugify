@@ -1,10 +1,12 @@
 {
   "name": "slugify-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turns text into a URL-safe slug.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc"
   },
